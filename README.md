@@ -13,6 +13,7 @@
 ### About Me
 
 - I’m currently learning deeper into **Web Development, Cloud Infrastructure, Cisco Networking, and Linux**.
+- AWS Certified **AI Practitioner**.
 - Fun fact: I like JKT48 and Victoria Kimberly is my oshi!
 
 ---
