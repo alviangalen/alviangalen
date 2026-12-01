@@ -13,7 +13,7 @@
 ### About Me
 
 - I’m currently learning deeper into **Web Development, Cloud Infrastructure, Cisco Networking, and Linux**.
-- AWS Certified **AI Practitioner**.
+- [AWS Certified **AI Practitioner**.] (https://www.credly.com/badges/931a0137-346c-4927-9862-2a71439842ff/public_url)
 - Fun fact: I like JKT48 and Victoria Kimberly is my oshi!
 
 ---
